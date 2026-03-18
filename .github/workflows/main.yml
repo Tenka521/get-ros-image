@@ -6,8 +6,8 @@ jobs:
     steps:
       - name: Pull and Save Image
         run: |
-          docker pull --platform linux/arm64 osrf/ros:humble-ros-base
-          docker save -o ros2_humble_arm64.tar osrf/ros:humble-ros-base
+          docker pull --platform linux/arm64 ros:humble-ros-base
+          docker save -o ros2_humble_arm64.tar ros:humble-ros-base
       - name: Upload to Artifacts
         uses: actions/upload-artifact@v4
         with:
